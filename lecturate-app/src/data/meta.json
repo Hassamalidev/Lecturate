@@ -1,0 +1,92 @@
+{
+ "counts": {
+  "en": 109,
+  "ur": 123
+ },
+ "categories": {
+  "en": [
+   {
+    "name": "Politics, Governance & Law",
+    "count": 11
+   },
+   {
+    "name": "Economy & Development",
+    "count": 10
+   },
+   {
+    "name": "Foreign Policy & International Relations",
+    "count": 18
+   },
+   {
+    "name": "Defence, Security & Terrorism",
+    "count": 10
+   },
+   {
+    "name": "Society & Social Issues",
+    "count": 14
+   },
+   {
+    "name": "Youth, Education & Family",
+    "count": 14
+   },
+   {
+    "name": "Women & Gender",
+    "count": 5
+   },
+   {
+    "name": "Media, Science & Technology",
+    "count": 9
+   },
+   {
+    "name": "Character, Ethics & Success",
+    "count": 15
+   },
+   {
+    "name": "Hypothetical (\"If I were...\") Topics",
+    "count": 3
+   }
+  ],
+  "ur": [
+   {
+    "name": "Siyasat, Hukoomat aur Qanoon (Politics, Governance & Law)",
+    "count": 13
+   },
+   {
+    "name": "Maeeshat aur Taraqqi (Economy & Development)",
+    "count": 12
+   },
+   {
+    "name": "Kharja Policy aur Kashmir (Foreign Policy & Kashmir)",
+    "count": 12
+   },
+   {
+    "name": "Difa aur Dehshatgardi (Defence & Terrorism)",
+    "count": 10
+   },
+   {
+    "name": "Muashra aur Samaji Masail (Society & Social Issues)",
+    "count": 18
+   },
+   {
+    "name": "Taleem, Naujawan aur Khandan (Education, Youth & Family)",
+    "count": 16
+   },
+   {
+    "name": "Khawateen aur Jins (Women & Gender)",
+    "count": 14
+   },
+   {
+    "name": "Media aur Technology (Media & Technology)",
+    "count": 14
+   },
+   {
+    "name": "Kirdar, Akhlaq aur Kamyabi (Character, Ethics & Success)",
+    "count": 12
+   },
+   {
+    "name": "Farzi (\"Agar main...\") Topics (Hypothetical)",
+    "count": 2
+   }
+  ]
+ }
+}

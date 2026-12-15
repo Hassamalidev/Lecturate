@@ -1,0 +1,28 @@
+{
+  "name": "lecturate-app",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Lecturette & group discussion preparation: how to speak on any topic, 232 prepared topics (English and Urdu) and a timed practice mode.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=20.19"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router": "^7.18.7"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "typescript": "~5.9",
+    "vite": "^8.4.3"
+  }
+}
