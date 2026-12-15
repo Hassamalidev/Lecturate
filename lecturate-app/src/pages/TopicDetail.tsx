@@ -79,6 +79,24 @@ export default function TopicDetail() {
             <p>{topic.stance}</p>
           </div>
 
+          {topic.quote && (
+            <figure className="quote">
+              <span className="quote-label">Quote to use</span>
+              <blockquote lang={topic.quote.translation ? 'ur-Latn' : undefined}>
+                {/* Couplets are stored as "line one / line two"; show each line separately. */}
+                <p>
+                  {topic.quote.text.split(' / ').map((line, i) => (
+                    <span key={i} className="quote-line">
+                      {line}
+                    </span>
+                  ))}
+                </p>
+              </blockquote>
+              {topic.quote.translation && <p className="quote-translation">“{topic.quote.translation}”</p>}
+              <figcaption>— {topic.quote.author}</figcaption>
+            </figure>
+          )}
+
           <section className="block">
             <h2 className="block-title">Opening</h2>
             <p>{topic.opening}</p>

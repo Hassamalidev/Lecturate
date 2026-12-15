@@ -5,6 +5,13 @@ export interface Point {
   text: string
 }
 
+export interface Quote {
+  text: string
+  author: string
+  /** English meaning, when the quote is in Urdu / Arabic. */
+  translation?: string
+}
+
 export interface Topic {
   id: string
   num: number
@@ -17,6 +24,8 @@ export interface Topic {
   /** Other wordings of the same topic in the original list. */
   alsoAskedAs: string[]
   stance: string
+  /** A quote to open or close the talk with. */
+  quote?: Quote
   opening: string
   points: Point[]
   otherSide: string

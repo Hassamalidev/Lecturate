@@ -3,7 +3,7 @@
 Lecturette and group discussion preparation for selection boards (ISSB-style).
 
 - **How to Speak**: the 3–4 minute structure, frameworks for dividing any topic, and what to do when you know nothing.
-- **Topics**: 109 English and 123 Urdu (Roman Urdu) topics. Each has a stand, opening, 4 points, the other side, facts, a way forward and a conclusion. Urdu topics also include ready Roman Urdu lines.
+- **Topics**: 109 English and 123 Urdu (Roman Urdu) topics. Each has a stand, a quote to use (Urdu quotes with English translation), opening, 4 points, the other side, facts, a way forward and a conclusion. Urdu topics also include ready Roman Urdu lines.
 - **Theme Banks**: 11 reusable argument banks (polarization, nationalism, AI…).
 - **Practice**: random topic → 2-minute preparation timer → speaking timer with a 3:00–4:00 target zone.
 
